@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1924
+slug  : the-elo-rating
+seal  : 648f446a941670448a5d20b117479a6f3791f21b7cf3ce584a3656e84c778532
+prev  : cb48f7ecd88a989dc7a1a48b4cf459a764d1ea9419c88e7319c0042fa4f772ef
+link  : cd9c09b1f8feca2ec59b8ba06c3bacc109314a644618a19dfd528562bc860892
+head  : a914b0b392ef20ce8cfa6eeaf7e51974ff8fe795816c6090400cd1f7ef233478
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
